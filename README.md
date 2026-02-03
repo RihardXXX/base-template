@@ -1,4 +1,4 @@
-# Coffee Shops Template (Docker Skeleton)
+# Base Template (Docker Skeleton)
 
 Минимальная болванка на основе docker-структуры текущего проекта.
 Сервисы и порты совпадают: `nginx → frontend:3000`, `nginx → backend:3001`, `/api`, `/socket.io`.
@@ -35,4 +35,3 @@ docker compose up -d
 - Frontend: http://localhost (через Nginx) или http://localhost:3000
 - Backend API: http://localhost/api/health
 - Socket.IO: ws://localhost/socket.io
-
